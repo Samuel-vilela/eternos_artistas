@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #111111;
+    line-height: 1.6;
+}
+
+.cabecalho {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 40px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.logo-marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #111111;
+    transition: transform 0.3s ease;
+}
+
+.logo-marca:hover {
+    transform: scale(1.04);
+}
+
+.icone-estrela {
+    width: 34px;
+    height: 34px;
+    color: #111111;
+}
+
+.nome-marca {
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.navegacao {
+    display: flex;
+    gap: 28px;
+}
+
+.link-menu {
+    text-decoration: none;
+    color: #444444;
+    font-size: 0.95rem;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.link-menu:hover,
+.link-menu.ativo {
+    color: #111111;
+    font-weight: 600;
+}
+
+.link-menu::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #111111;
+    transition: width 0.3s ease;
+}
+
+.link-menu:hover::after,
+.link-menu.ativo::after {
+    width: 100%;
+}
+
+.container-biografia {
+    max-width: 1280px;
+    margin: 24px auto 80px;
+    padding: 0 40px;
+}
+
+.secao-perfil {
+    display: flex;
+    align-items: flex-start;
+    gap: 56px;
+    margin-bottom: 72px;
+}
+
+.moldura-foto {
+    flex: 0 0 380px;
+    aspect-ratio: 3 / 4.4;
+    overflow: hidden;
+    background-color: #111111;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: 
+        transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.moldura-foto:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 
+        0 26px 42px -10px rgba(0, 0, 0, 0.38),
+        0 10px 18px -6px rgba(0, 0, 0, 0.22);
+}
+
+.foto-artista {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.moldura-foto:hover .foto-artista {
+    transform: scale(1.04);
+}
+
+.conteudo-texto {
+    flex: 1;
+}
+
+.etiqueta-genero {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+.titulo-artista {
+    font-size: 3.4rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 1.05;
+    color: #111111;
+    margin-bottom: 6px;
+}
+
+.subtitulo-artista {
+    font-size: 1.05rem;
+    color: #666666;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.paragrafo-bio {
+    font-size: 1.02rem;
+    color: #2b2b2b;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.grade-destaques {
+    display: flex;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.cartao-destaque {
+    flex: 1;
+    padding: 18px 20px;
+    background-color: #f8f8f8;
+    border: 1px solid #e6e6e6;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cartao-destaque:hover {
+    transform: translateY(-6px);
+    background-color: #ffffff;
+    box-shadow: 0 14px 26px rgba(0, 0, 0, 0.1);
+}
+
+.numero-destaque {
+    display: block;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #111111;
+    margin-bottom: 4px;
+}
+
+.descricao-destaque {
+    font-size: 0.85rem;
+    color: #555555;
+}
+
+.titulo-secao {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #111111;
+}
+
+.lista-albuns {
+    display: flex;
+    gap: 24px;
+}
+
+.cartao-album {
+    flex: 1;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.cartao-album:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 32px rgba(0, 0, 0, 0.14);
+}
+
+.ano-album {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #777777;
+    text-transform: uppercase;
+}
+
+.nome-album {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin: 6px 0 10px;
+    color: #111111;
+}
+
+.detalhe-album {
+    font-size: 0.92rem;
+    color: #444444;
+}
+
